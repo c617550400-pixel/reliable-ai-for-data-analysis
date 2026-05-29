@@ -17,6 +17,8 @@ The problem isn't that the model is dumb. The hard part of analysis was never th
 **This repo gives it to them, in three layers of depth.**
 这个仓库分三层深度，把这些经验喂给 AI。
 
+![Same data, two answers — why you can't trust an AI's analysis by default 同一份数据,两个答案](./assets/distinct-count-trap.svg)
+
 ---
 
 ## Start here — three layers 从这里开始：三层
@@ -57,6 +59,10 @@ Pick your depth. Each layer stands alone; together they go from "stop making err
 
 *Best for: people who want to build a real analysis knowledge base, not just patch one chat.*
 *适合：想搭一套真正的分析知识库、而不只是修补单次对话的人。*
+
+![AI knowledge ingest workflow](./assets/workflow-en.svg)
+
+![AI 知识沉淀工作流](./assets/workflow-zh.svg)
 
 ---
 

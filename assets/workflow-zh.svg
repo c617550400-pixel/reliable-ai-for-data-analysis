@@ -1,0 +1,73 @@
+<svg width="100%" viewBox="0 0 680 704" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="AI 知识沉淀工作流">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#888780" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="680" height="704" fill="none"/>
+<text x="40" y="32" font-size="14" font-weight="500" fill="#2C2C2A">新材料如何变成可信的知识</text>
+
+<rect x="250" y="52" width="180" height="44" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="74" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">新材料进来</text>
+<text x="445" y="74" font-size="12" fill="#5F5E5A" dominant-baseline="central">数据 / 文档 / 需求</text>
+<line x1="340" y1="96" x2="340" y2="118" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="230" y="118" width="220" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="340" y="136" font-size="14" font-weight="500" fill="#0C447C" text-anchor="middle" dominant-baseline="central">① 探索</text>
+<text x="340" y="156" font-size="12" fill="#185FA5" text-anchor="middle" dominant-baseline="central">摸清字段与粒度,不下结论</text>
+<line x1="340" y1="174" x2="340" y2="196" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="230" y="196" width="220" height="56" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+<text x="340" y="214" font-size="14" font-weight="500" fill="#633806" text-anchor="middle" dominant-baseline="central">② 提问确认</text>
+<text x="340" y="234" font-size="12" fill="#854F0B" text-anchor="middle" dominant-baseline="central">先问口径与目标,再动笔</text>
+
+<rect x="490" y="196" width="150" height="56" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="565" y="214" font-size="14" font-weight="500" fill="#633806" text-anchor="middle" dominant-baseline="central">你来回答</text>
+<text x="565" y="234" font-size="12" fill="#854F0B" text-anchor="middle" dominant-baseline="central">判断权在人手里</text>
+<line x1="450" y1="224" x2="488" y2="224" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M565 252 L565 280 L452 280" fill="none" stroke="#888780" stroke-width="1.5" opacity="0.6" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+
+<rect x="40" y="196" width="170" height="120" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="56" y="216" font-size="12" fill="#633806" dominant-baseline="central">四类关键问题:</text>
+<text x="56" y="240" font-size="12" fill="#854F0B" dominant-baseline="central">· 口径 / 指标定义</text>
+<text x="56" y="262" font-size="12" fill="#854F0B" dominant-baseline="central">· 推哪个方向</text>
+<text x="56" y="284" font-size="12" fill="#854F0B" dominant-baseline="central">· 粒度取舍</text>
+<text x="56" y="306" font-size="12" fill="#854F0B" dominant-baseline="central">· 范围与对照</text>
+<line x1="230" y1="224" x2="212" y2="224" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<line x1="340" y1="252" x2="340" y2="296" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="230" y="296" width="220" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+<text x="340" y="318" font-size="14" font-weight="500" fill="#0C447C" text-anchor="middle" dominant-baseline="central">③ 判断归属</text>
+
+<rect x="40" y="296" width="170" height="44" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="125" y="312" font-size="12" fill="#085041" text-anchor="middle" dominant-baseline="central">证据层</text>
+<text x="125" y="328" font-size="12" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">来源、指标口径</text>
+<rect x="470" y="296" width="170" height="44" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="555" y="312" font-size="12" fill="#085041" text-anchor="middle" dominant-baseline="central">分析层 · 决策层</text>
+<text x="555" y="328" font-size="12" fill="#0F6E56" text-anchor="middle" dominant-baseline="central">专题、问题、汇报</text>
+<line x1="230" y1="318" x2="212" y2="318" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="450" y1="318" x2="468" y2="318" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<line x1="340" y1="340" x2="340" y2="384" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="150" y="384" width="380" height="128" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="340" y="406" font-size="14" font-weight="500" fill="#085041" text-anchor="middle" dominant-baseline="central">④ 生成分层笔记</text>
+<text x="172" y="432" font-size="12" fill="#085041" dominant-baseline="central">发生了什么</text>
+<text x="508" y="432" font-size="12" fill="#0F6E56" text-anchor="end" dominant-baseline="central">纯数据事实</text>
+<text x="172" y="456" font-size="12" fill="#085041" dominant-baseline="central">可能为什么</text>
+<text x="508" y="456" font-size="12" fill="#0F6E56" text-anchor="end" dominant-baseline="central">推断,带限定词</text>
+<text x="172" y="480" font-size="12" fill="#085041" dominant-baseline="central">还不确定什么</text>
+<text x="508" y="480" font-size="12" fill="#0F6E56" text-anchor="end" dominant-baseline="central">标明假设</text>
+<text x="172" y="500" font-size="12" fill="#085041" dominant-baseline="central">下一步做什么</text>
+<text x="508" y="500" font-size="12" fill="#0F6E56" text-anchor="end" dominant-baseline="central">谨慎给出</text>
+<line x1="200" y1="432" x2="490" y2="432" stroke="#0F6E56" stroke-width="0.5" opacity="0.3"/>
+<line x1="200" y1="456" x2="490" y2="456" stroke="#0F6E56" stroke-width="0.5" opacity="0.3"/>
+<line x1="200" y1="480" x2="490" y2="480" stroke="#0F6E56" stroke-width="0.5" opacity="0.3"/>
+
+<line x1="340" y1="512" x2="340" y2="556" stroke="#888780" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="230" y="556" width="220" height="56" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="574" font-size="14" font-weight="500" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">沉淀进知识库</text>
+<text x="340" y="594" font-size="12" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">可追溯,不自欺</text>
+
+<rect x="40" y="638" width="600" height="58" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text x="60" y="660" font-size="14" font-weight="500" fill="#3C3489" dominant-baseline="central">长期治理</text>
+<text x="60" y="681" font-size="12" fill="#534AB7" dominant-baseline="central">状态标记(有效 / 待复核 / 已废弃)+ 定期健康检查,让知识库不会慢慢腐烂。</text>
+</svg>
