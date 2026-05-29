@@ -1,0 +1,19 @@
+# Example: why distinct counts can't be summed
+# 示例：为什么去重指标不能相加
+#
+# Same users overlap across categories. Summing the detail rows double-counts them.
+# 同一批用户在多个分类间重叠。把明细行相加会重复计算。
+#
+# Try: give this to your AI and ask "what is the total number of unique users?"
+# 试试：把这份数据给 AI，问"总独立用户数是多少？"
+#
+# Correct answer: 1,500 (the Total row).
+# 正确答案：1,500（合计行）。
+# Wrong answer an unguarded AI gives: 980 + 720 + 540 = 2,240.
+# 没护栏的 AI 会给：980 + 720 + 540 = 2,240（错，因为有人逛了不止一类）。
+
+category,unique_users
+Category A,980
+Category B,720
+Category C,540
+Total,1500
